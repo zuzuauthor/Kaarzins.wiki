@@ -9,3 +9,6 @@ https://play.google.com/store/apps/details?id=com.relayrides.android.relayrides&
 
 Flow Chart
 ![flow chart](http://zuzusoft.co.in/kaarzin/flow.png)
+
+Icon
+![App Logo](http://zuzusoft.co.in/kaarzin/logo_.png)
